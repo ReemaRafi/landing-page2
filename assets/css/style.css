@@ -1,0 +1,59 @@
+/* Theme variables */
+:root {
+  --bg: #ffffff;
+  --fg: #121212;
+  --muted: #6c757d;
+  --primary: #dc3545;
+  --card: #ffffff;
+  --soft: #f8f9fa;
+}
+html[data-theme="dark"] {
+  --bg: #0b0b0d;
+  --fg: #e6e6e6;
+  --muted: #9aa0a6;
+  --primary: #ff445a;
+  --card: #141417;
+  --soft: #101216;
+}
+
+* { box-sizing: border-box; }
+body {
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji';
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.navbar, .bg-body-tertiary { background-color: var(--soft) !important; }
+
+/* Hero */
+.hero-section { padding-top: 7rem; padding-bottom: 4rem; }
+.hero-image { max-height: 520px; object-fit: cover; }
+.countdown-wrap { font-weight: 600; }
+
+/* Cards */
+.feature-card, .mini-card, .review-card {
+  background: var(--card);
+  border: 1px solid rgba(0,0,0,0.06);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.feature-card:hover, .mini-card:hover, .review-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+  border-color: rgba(220,53,69,.35);
+}
+
+/* Footer */
+footer { background: var(--soft); }
+footer .bi { transition: transform .2s ease; }
+footer a:hover .bi { transform: translateY(-2px) scale(1.05); }
+
+/* Forms */
+.form-control, .form-select { background: var(--card); color: var(--fg); border-color: rgba(0,0,0,0.15); }
+.form-control:focus, .form-select:focus { border-color: var(--primary); box-shadow: 0 0 0 .25rem rgba(220,53,69,.25); }
+.btn-danger { background: var(--primary); border-color: var(--primary); }
+.btn-outline-danger { color: var(--primary); border-color: var(--primary); }
+.btn-outline-danger:hover { background: var(--primary); color: #fff; }
+
+/* Utilities */
+.rounded-4 { border-radius: 1rem !important; }
+.shadow-lg { box-shadow: 0 1rem 3rem rgba(0,0,0,0.15) !important; }
